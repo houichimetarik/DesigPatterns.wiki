@@ -3,3 +3,4 @@ I have studied many design patterns and implemented some conceptual samples of t
 # What do we need to understand?
 Two concepts need to be understood before diving into the samples:
  1. Abstraction: taking something from a concrete dimension to an abstract dimension, the operation of making it a concept that we can use in many other concrete talking and operations
+2.  dzdazda
