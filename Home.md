@@ -4,3 +4,11 @@ I have studied many design patterns and implemented some conceptual samples of t
 Two concepts need to be understood before diving into the samples:
  1. Abstraction: taking a class from a concrete dimension to an abstract dimension, the operation of making it a concept that we can use in many other concrete talking and operations
 2.  inheritance: enrich a class with its superclass abilities it is also used for specialization: make the class different than its similar classes, specialization is totally contrary to the abstraction procedure in some 'sense'
+# How this is organized?
+for every pattern, I have provided:
+* Its name
+* Its type
+* Problem(s) that is it solving
+* solutions to those problems 
+* Consequences of such design
+* Conceptual samples to implement it
