@@ -1,0 +1,3 @@
+# What is it all about?
+I have studied many design patterns and implemented conceptual samples of them, to determine which of the design patterns we should use, we must first identify the design problem that we are dealing with, this information usually emerges from the problem itself, but to make it easy, I have enumerated a number of design problems already identified by prior software engineers, this way, we only need to match the problem at hand with them, once the design problem is matched I have provided the templates to implement the solution based on the pattern directly.
+# What do we need to understand?
