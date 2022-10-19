@@ -9,7 +9,7 @@ its internal states and communication with the outside world
 * A feature of a class: is a part of a class that, among others, defines the class itself, there are 4 types of features:
 
    1. Non-static features: characterizes individual instances of classifier/class, they change from one instance to another
-   2.  static features: represents some characteristic of the classifier/class itself, by definition, these characteristic are shared
+   2.  Static features: represents some characteristic of the classifier/class itself, by definition, these characteristic are shared
   between all the instances of a classifier
    3.  Structural Feature: it is an element that participates in building the structure of a classifier/class, it is usually typed, for example, a property or a class variable
    4.  Behavioral Feature: it defines how an instance should behave when reacting to either its internal state or the external world 
