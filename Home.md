@@ -20,6 +20,9 @@ should do.
 * Abstraction: taking a class from a concrete dimension to an abstract dimension, the operation of making it a concept that we can use in many other concrete talking and operations, we also call it a generalization.
 * Inheritance: enrich a class with its superclass abilities it is also used for specialization: make the class different than its similar classes, specialization is totally contrary to the abstraction procedure in this context
 * An object: an instance of a class.
+* An aggregation: is a binary asymmetric relationshipe between between two entities (classifiers or properties), in a way that
+one can be constructed (logically or physically) by a group of the other ( example: a triangle is a collection of 3 segments), note that a segment can be part
+of another triangle, as a result, if a triangle is deleted all segments that constitute it may need to persist
 # How this is organized?
 for every pattern, I have provided:
 * Its name
