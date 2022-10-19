@@ -19,6 +19,7 @@ implemented, however, it does not provide details of what classes' methods
 should do.
 * Abstraction: taking a class from a concrete dimension to an abstract dimension, the operation of making it a concept that we can use in many other concrete talking and operations, we also call it a generalization.
 * Inheritance: enrich a class with its superclass abilities it is also used for specialization: make the class different than its similar classes, specialization is totally contrary to the abstraction procedure in this context
+* An object: an instance of a class.
 # How this is organized?
 for every pattern, I have provided:
 * Its name
@@ -27,4 +28,4 @@ for every pattern, I have provided:
 * solutions to those problems 
 * Consequences of such design
 * Conceptual samples to implement it
-***
+
