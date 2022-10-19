@@ -7,11 +7,13 @@ meanings, features, and constraints, it also defines how these objects can
 be defined and managed, it specifies how an object should manage
 its internal states and communication with the outside world
 * A feature of a class: is a part of a class that, among others, defines the class itself, there are 4 types of features:
->  Non-static features: characterizes individual instances of classifier/class, they change from one instance to another
->  static features: represents some characteristic of the classifier/class itself, by definition these characteristic are shared
+
+   1. Non-static features: characterizes individual instances of classifier/class, they change from one instance to another
+   2.  static features: represents some characteristic of the classifier/class itself, by definition, these characteristic are shared
   between all the instances of a classifier
->  Structural Feature: it is an element that participates in building the structure of a classifier/class, it is usually typed, for example, a property or a class variable
->  Behavioral Feature: it defines how an instance should behave when reacting to either its internal state or the external world 
+   3.  Structural Feature: it is an element that participates in building the structure of a classifier/class, it is usually typed, for example, a property or a class variable
+   4.  Behavioral Feature: it defines how an instance should behave when reacting to either its internal state or the external world 
+
 * An interface: an obligated outline describes how a class should be
 implemented, however, it does not provide details of what classes' methods
 should do.
@@ -25,3 +27,4 @@ for every pattern, I have provided:
 * solutions to those problems 
 * Consequences of such design
 * Conceptual samples to implement it
+***
