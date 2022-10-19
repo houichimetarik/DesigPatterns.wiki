@@ -10,7 +10,7 @@ its internal states and communication with the outside world
 implemented, however, it does not provide details of what classes' methods
 should do.
 * Abstraction: taking a class from a concrete dimension to an abstract dimension, the operation of making it a concept that we can use in many other concrete talking and operations
-* Inheritance: enrich a class with its superclass abilities it is also used for specialization: make the class different than its similar classes, specialization is totally contrary to the abstraction procedure in some 'sense'
+* Inheritance: enrich a class with its superclass abilities it is also used for specialization: make the class different than its similar classes, specialization is totally contrary to the abstraction procedure in this context
 # How this is organized?
 for every pattern, I have provided:
 * Its name
