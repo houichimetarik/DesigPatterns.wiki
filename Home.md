@@ -28,7 +28,7 @@ one can be constructed (logically or physically) by a group of the other, howeve
 one composite (whole) at a time, example: a folder(the whole) can contain many files(the part) but a file cannot exist in many folders in
 the same time (at least if we copy it), as a result, if we delete a folder, all the files must be deleted
 # How this is organized?
-for every pattern, I have provided:
+For every pattern, I have provided:
 * Its name
 * Its type
 * Problem(s) that is it solving
