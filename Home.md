@@ -1,7 +1,7 @@
 # What is it all about?
 I have studied many design patterns and implemented some conceptual samples of them, to determine which of the design patterns we should use, we must first identify the design problem that we are dealing with, this information usually emerges from the problem itself, but to make it easy, I have enumerated a number of design problems already identified by prior software engineers, this way, we only need to match the problem at hand with them, once the design problem is matched I have provided the design pattern related to the matched problem and also some of the consequences of the proposed design, I have also provided the basic templates to implement the pattern in Python.
 # What do we need to understand?
-Two concepts need to be understood before diving into the samples:
+A number of concepts need to be understood before diving into the samples:
 * A class: is a classifier of a number of objects that share
 meanings, features, and constraints, it also defines how these objects can
 be defined and managed, it specifies how an object should manage
@@ -9,7 +9,7 @@ its internal states and communication with the outside world
 * A feature of a class: is a part of a class that, among others, defines the class itself, there are 4 types of features:
 
    1. Non-static features: characterizes individual instances of classifier/class, they change from one instance to another
-   2.  Static features: represents some characteristic of the classifier/class itself, by definition, these characteristic are shared
+   2.  Static features: represents some characteristic of the classifier/class itself, by definition, these characteristics are shared
   between all the instances of a classifier
    3.  Structural Feature: it is an element that participates in building the structure of a classifier/class, it is usually typed, for example, a property or a class variable
    4.  Behavioral Feature: it defines how an instance should behave when reacting to either its internal state or the external world 
