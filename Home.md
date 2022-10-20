@@ -31,6 +31,7 @@ the same time (at least if we copy it), as a result, if we delete a folder, all 
 
 # What are some strategies used by software designers?
 * **Abstracting classes**: we often use abstracting we want all the classes that implement the interface to share certain features, we also use it to decouple our code from the class that implements the interface, for example, if a Lion implements the Animal interface which contains a method called 'move()', then we don't need to explicitly use a Lion instance to call 'move()'.
+* **Inheritance**: is used to enrich and extend objects' abilities, we can also use multiple inheritances to group and use a number of different abilities in one object. Inheritance is also used to make an object special, in addition to all the abilities inherited from its superclass an object can add its own capabilities.
 * **Creational patterns**: Creational design patterns abstract the instantiation process. They help make a system independent of how its objects are created, composed, and represented.
 * **Structural patterns**: Structural patterns are concerned with how classes and objects are composed to form larger structures. Structural class patterns use inheritance to compose interfaces or implementations.
 * **Behavioral patterns**: Behavioral patterns are concerned with algorithms and the assignment of responsibilities between objects. Behavioral patterns describe not just patterns of objects or classes but also the patterns of communication between them.
