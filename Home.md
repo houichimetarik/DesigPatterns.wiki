@@ -29,6 +29,8 @@ one composite (whole) at a time, example: a folder(the whole) can contain many f
 the same time (at least if we copy it), as a result, if we delete a folder, all the files must be deleted
 * **Coupling**: the degree of dependency between two entities ( classes, methods...), for example, when a class must use the explicit name or variable's name of another class in order to call a routine or a function, thus if we delete a class or change something inside it, our code must also change, low coupling is a recommended practice in software engineering.
 
+# What are some strategies used by software designers?
+
 # How this is organized?
 For every pattern, I have provided:
 * Its name
