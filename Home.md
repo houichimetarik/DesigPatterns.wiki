@@ -27,6 +27,8 @@ of another triangle, as a result, if a triangle is deleted all segments that con
 one can be constructed (logically or physically) by a group of the other, however, it is a whole/part relationship: a part could be included in at most 
 one composite (whole) at a time, example: a folder(the whole) can contain many files(the part) but a file cannot exist in many folders in
 the same time (at least if we copy it), as a result, if we delete a folder, all the files must be deleted
+* **Coupling**: the degree of dependency between two entities ( classes, methods...), for example when a class must use the explicit name or variable's name of the other class in order to call a routine or a function, thus if we delete a class or change something inside it, our code must also change, low coupling is a recommended practice in software engineering.
+
 # How this is organized?
 For every pattern, I have provided:
 * Its name
