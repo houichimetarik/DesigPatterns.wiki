@@ -30,7 +30,7 @@ the same time (at least if we copy it), as a result, if we delete a folder, all 
 * **Coupling**: the degree of dependency between two entities ( classes, methods...), for example, when a class must use the explicit name or variable's name of another class in order to call a routine or a function, thus if we delete a class or change something inside it, our code must also change, low coupling is a recommended practice in software engineering.
 
 # What are some strategies used by software designers?
-*** Abstracting a class**: we often use abstracting we want all the classes that implement the interface to share certain features, we also use it to decouple our code from the class that implements the interface, for example, if a Lion implements the Animal interface which contains a method called 'move()', then we don't need to explicitly use a a Lion instance to call 'move()'.
+* **Abstracting a class**: we often use abstracting we want all the classes that implement the interface to share certain features, we also use it to decouple our code from the class that implements the interface, for example, if a Lion implements the Animal interface which contains a method called 'move()', then we don't need to explicitly use a Lion instance to call 'move()'.
 # How this is organized?
 For every pattern, I have provided:
 * Its name
